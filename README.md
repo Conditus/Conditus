@@ -1,8 +1,7 @@
-- 👋 Hi, I’m @Conditus (the real name is Ilya);
-- 👀 I’m interested in quantum computing and metamaterials;
-- 🌱 I’m currently learning math, coding, and crypthography in quantum sphere;
-- 💞️ I’m looking to collaborate on quantum algorithms
-- 📫 How to reach me - ilyushkaklichuk@gmail.com
+# Привет, я Илья
+**Data Scientist / ML Engineer / GenAI**  
+3 года коммерческого опыта в AI. Специализируюсь на production-развёртывании ML-сервисов: от классических моделей до LLM-агентов и RAG.
+
 
 <!---
 Conditus/Conditus is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
